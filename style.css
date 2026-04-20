@@ -1,0 +1,1515 @@
+body {
+    width: 1920px;
+    height: 7261px;
+    margin: 0;
+    padding: 0;
+    background-color: #282B38;
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 90px;
+    margin-left: 390px;
+}
+
+.logo img {
+    height: 60px;
+}
+
+.menu {
+    display: flex;
+    gap: 45px;
+    list-style-type: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.btn {
+    background-color: #E58D35;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e56a00;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.bigcard {
+    position: relative;
+    width: 1820px;
+    height: 700px;
+    margin: 0 auto;
+    border-radius: 20px;
+    background: linear-gradient(to right, rgba(40,43,56,0.8) 20%, rgba(40,43,56,0) 80%), url('img/ship.jpg') center/cover no-repeat;
+}
+
+.banner-content {
+    position: absolute;
+    top: 120px;
+    left: 300px;
+    color: #fff;
+    max-width: 500px;
+}
+
+
+.banner-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+}
+
+.banner-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    font-weight: 200;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+}
+
+.btn1 {
+    background-color: #E58D35;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding-bottom: 22px;
+    padding-left: 33px;
+    padding-right: 97px;
+    padding-top: 23px;
+    border: none;
+    border-radius: 90px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn1:hover {
+    background-color: #e56a00;
+}
+
+.sum-content h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 355px;
+    margin-top: 97px;
+}
+
+.sum-bord {
+    width: 650px;
+    height: 597px;
+    background-color: #363A4D;
+    border-radius: 20px;
+    margin-left: 355px;
+    margin-top: 62px;
+}
+
+.circle1 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 90px;
+    background-color: #89C249;
+    margin-top: -30px;
+    margin-left: 50px;
+}
+
+.circle1 p {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+}
+
+.circle2 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 90px;
+    background-color: #89C249;
+    margin-top: -30px;
+    margin-left: 151px;
+}
+
+.circle2 p {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+}
+
+.circle3 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 90px;
+    background-color: #363A4D;
+    margin-top: -30px;
+    margin-left: 252px;
+}
+
+.circle4 {
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    border-radius: 90px;
+    background-color: #282B38;
+    margin-top: -28px;
+    margin-left: 254px;
+}
+
+.circle4 p {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: #BFBFBF;
+}
+
+.sum-main {
+    position: relative;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+}
+
+.name {
+    position: absolute;
+    top: 70px;
+    left: 50px;
+}
+
+.num {
+    position: absolute;
+    top: 186px;
+    left: 50px;
+}
+
+.email {
+    position: absolute;
+    top: 186px;
+    left: 334px;
+}
+
+.com {
+    position: absolute;
+    top: 290px;
+    left: 50px;
+}
+
+.name-info {
+    position: absolute;
+    width: 526px;
+    height: 56px;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    background-color: #FFFFFF;
+    border: 1px solid white;
+    color: #CBCBCB;
+    font-size: 15px;
+    top: 110px;
+    left: 50px;
+}
+
+.num-info {
+    position: absolute;
+    width: 242px;
+    height: 56px;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    background-color: #FFFFFF;
+    border: 1px solid white;
+    color: #CBCBCB;
+    font-size: 15px;
+    top: 226px;
+    left: 50px;
+}
+
+.email-info {
+    position: absolute;
+    width: 242px;
+    height: 56px;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    background-color: #FFFFFF;
+    border: 1px solid white;
+    color: #CBCBCB;
+    font-size: 15px;
+    top: 226px;
+    left: 334px;
+}
+
+.com-info {
+    position: absolute;
+    width: 526px;
+    height: 147px;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    background-color: #FFFFFF;
+    border: 1px solid white;
+    color: #CBCBCB;
+    font-size: 15px;
+    top: 332px;
+    left: 50px;
+}
+
+.back {
+    position: absolute;
+    width: 138px;
+    height: 68px;
+    border-radius: 90px;
+    background-color: transparent;
+    border: 1px solid #E58D35;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 500px;
+    left: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.back:hover {
+    transition: 300ms ease;
+    background-color: #E58D35;
+}
+
+.next {
+    position: absolute;
+    width: 253px;
+    height: 68px;
+    border-radius: 90px;
+    background-color: #E58D35;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 500px;
+    right: 50px;
+    padding-right: 97px;
+    padding-left: 33px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.next:hover {
+    transition: 300ms ease;
+    background-color: #e56a00;
+}
+
+.briga {
+    position: absolute;
+    display: flex;
+    right: 150px;
+    top: 930px;
+}
+
+.why-main {
+    position: relative;
+    width: 1820px;
+    height: 800px;
+    margin: 0 auto;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 75px;
+}
+
+.why-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 540px;
+    margin-top: 85px;
+}
+
+.line {
+    position: absolute;
+    width: 150px;
+    height: 3px;
+    background-color: orange;
+    margin-left: 830px;
+    margin-top: 160px;
+}
+
+.circ1 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    top: 220px;
+    left: 320px;
+}
+
+.circ2 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    top: 220px;
+    left: 650px;
+}
+
+.circ3 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    top: 220px;
+    left: 1020px;
+}
+
+.circ4 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    top: 220px;
+    left: 1350px;
+}
+
+.circ5 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    top: 464px;
+    left: 320px;
+}
+
+.circ6 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    top: 464px;
+    background-color: transparent;
+    left: 650px;
+}
+
+.circ7 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    top: 464px;
+    background-color: transparent;
+    left: 1020px;
+}
+
+.circ8 {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    top: 464px;
+    border: 1px solid #6C7188;
+    border-radius: 90px;
+    background-color: transparent;
+    left: 1350px;
+}
+
+.gr1 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #89C249;
+    border-radius: 90px;
+    left: 10px;
+    top: 10px;
+}
+
+.icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    left: 35px;
+    top: 35px;
+}
+
+.text-info {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 340px;
+    left: 300px;
+    color: white;
+}
+
+.text-info2 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 340px;
+    left: 640px;
+    color: white;
+}
+
+.text-info3 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 340px;
+    left: 1010px;
+    color: white;
+}
+
+.text-info4 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 340px;
+    left: 1335px;
+    color: white;
+}
+
+.text-info5 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 580px;
+    left: 322px;
+    color: white;
+}
+
+.text-info6 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 580px;
+    left: 645px;
+    color: white;
+}
+
+.text-info7 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 580px;
+    left: 1025px;
+    color: white;
+}
+
+.text-info8 {
+    position: absolute;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    text-align: center;
+    top: 580px;
+    left: 1300px;
+    color: white;
+}
+
+.var-content {
+    position: relative;
+    width: 1920px;
+    height: 790px;
+}
+
+.var-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 575px;
+    top: 150px;
+}
+
+.line2 {
+    position: absolute;
+    width: 150px;
+    height: 3px;
+    background-color: #89C249;
+    margin-left: 875px;
+    margin-top: 250px;
+}
+
+.var-card {
+    position: absolute;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 350px;
+    left: 310px;
+}
+
+.var-card2 {
+    position: absolute;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 350px;
+    left: 770px;
+}
+
+.var-card2 .ico {
+    position: absolute;
+    width: 30px;
+    height: 32px;
+    left: 72px;
+    top: 294px;
+}
+
+.var-card2 .ico2 {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: 205px;
+    top: 296px;
+}
+
+.var-card2 .ico-inf {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    left: 107px;
+    top: 286px;
+}
+
+.var-card2 .ico2-inf {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    left: 239px;
+    top: 286px;
+}
+
+.var-card2 .card-tit {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    top: 235px;
+    color: white;
+    left: 158px;
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.var-card2 .st {
+    position: absolute;
+    color: #A3A3A3;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    top: 346px;
+    left: 120px;
+}
+
+.var-card2 .price {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    top: 304px;
+    right: 149px;
+}
+
+.var-card2 .st2 {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    top: 346px;
+    right: 106px;
+}
+
+.var-card3 {
+    position: relative;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 350px;
+    left: 1230px;
+    background-image: linear-gradient(to top, rgba(0,0,0,0.91) 0%, rgba(0,0,0,0) 91%), url(img/Logo\ design.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.var-card .bann {
+    width: 360px;
+    height: 229px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.var-card2 .bann {
+    width: 360px;
+    height: 229px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.var-card3 h2 {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 240px;
+    left: 30px;
+}
+
+.var-card3 p {
+    position: absolute;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 280px;
+    left: 30px;
+    color: white;
+}
+
+.more {
+    position: absolute;
+    width: 153px;
+    height: 50px;
+    border-radius: 90px;
+    background-color: transparent;
+    border: 1px solid #E58D35;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 408px;
+    left: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.more:hover {
+    transition: 300ms ease;
+    background-color: #E58D35;
+}
+
+.more2 {
+    position: absolute;
+    width: 153px;
+    height: 50px;
+    border-radius: 90px;
+    background-color: transparent;
+    border: 1px solid #E58D35;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 408px;
+    right: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.more2:hover {
+    transition: 300ms ease;
+    background-color: #E58D35;
+}
+
+.inv {
+    position: absolute;
+    width: 153px;
+    height: 50px;
+    border-radius: 90px;
+    background-color: #E58D35;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 408px;
+    left: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.var-card .ico {
+    position: absolute;
+    width: 30px;
+    height: 32px;
+    left: 72px;
+    top: 294px;
+}
+
+.var-card .ico2 {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: 205px;
+    top: 296px;
+}
+
+.var-card .ico-inf {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    left: 107px;
+    top: 286px;
+}
+
+.var-card .ico2-inf {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    left: 239px;
+    top: 286px;
+}
+
+.var-card .card-tit {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    top: 235px;
+    color: white;
+    left: 158px;
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.var-card .st {
+    position: absolute;
+    color: #A3A3A3;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    top: 346px;
+    left: 120px;
+}
+
+.var-card .price {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    top: 304px;
+    right: 149px;
+}
+
+.var-card .st2 {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    top: 346px;
+    right: 106px;
+}
+
+.serv-main {
+    position: relative;
+    width: 1820px;
+    height: 850px;
+    margin: 0 auto;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 75px;
+}
+
+.serv-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 840px;
+    margin-top: 70px;
+}
+
+.line3 {
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: orange;
+    margin-left: 860px;
+    margin-top: 140px;
+}
+
+.serv-card {
+    position: absolute;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 220px;
+    left: 260px;
+    background-image: linear-gradient(to top, rgba(0,0,0,0.91) 0%, rgba(0,0,0,0) 91%), url(img/Rectangle\ 30.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.serv-card h2 {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 240px;
+    left: 30px;
+}
+
+.serv-card p {
+    position: absolute;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 280px;
+    left: 30px;
+    color: white;
+}
+
+.serv-card2 {
+    position: absolute;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 220px;
+    left: 720px;
+    background-image: linear-gradient(to top, rgba(0,0,0,0.91) 0%, rgba(0,0,0,0) 91%), url(img/Rectangle\ 25.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.serv-card2 h2 {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 240px;
+    left: 30px;
+}
+
+.serv-card2 p {
+    position: absolute;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 280px;
+    left: 30px;
+    color: white;
+}
+
+
+.serv-card3 {
+    position: absolute;
+    width: 360px;
+    height: 483px;
+    border-radius: 20px;
+    background-color: #363A4D;
+    top: 220px;
+    left: 1180px;
+    background-image: linear-gradient(to top, rgba(0,0,0,0.91) 0%, rgba(0,0,0,0) 91%), url(img/Rectangle\ 24.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.serv-card3 h2 {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    top: 240px;
+    left: 30px;
+}
+
+.serv-card3 p {
+    position: absolute;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 280px;
+    left: 30px;
+    color: white;
+}
+
+.about-content {
+    position: relative;
+    width: 1920px;
+    height: 721px;
+}
+
+.about-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 390px;
+    margin-top: 244px;
+}
+
+.line4 {
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: #89C249;
+    margin-left: 390px;
+    margin-top: 308px;
+}
+
+.about-content .about-one {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 200;
+    font-size: 18px;
+    top: 370px;
+    left: 390px;
+}
+
+.about-content .about-two {
+    position: absolute;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 200;
+    font-size: 18px;
+    top: 550px;
+    left: 390px;
+}
+
+.cir {
+    position: relative;
+    width: 550px;
+    height: 550px;
+    border-radius: 900px;
+    top: 190px;
+    left: 1000px;
+    background-color: #363A4D;
+}
+
+.cir .tab {
+    position: absolute;
+    width: 560px;
+    height: 644px;
+    left: 30px;
+    top: -30px;
+}
+
+.cir .pen {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    left: -65px;
+    top: 140px;
+}
+
+.faq-content {
+    position: relative;
+    width: 1920px;
+    height: 721px;
+}
+
+.faq-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 680px;
+    margin-top: 70px;
+}
+
+.line5 {
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: orange;
+    margin-left: 920px;
+    margin-top: 140px;
+}
+
+.faq-one {
+    position: absolute;
+    width: 716px;
+    height: 64px;
+    background-color: transparent;
+    border: 1px solid #3A444E;
+    border-radius: 10px;
+    top: 189px;
+    left: 390px;
+}
+
+.faq-two {
+    position: absolute;
+    width: 716px;
+    height: 64px;
+    background-color: transparent;
+    border: 1px solid #3A444E;
+    border-radius: 10px;
+    top: 269px;
+    left: 390px;
+}
+
+.faq-three {
+    position: absolute;
+    width: 716px;
+    height: 64px;
+    background-color: transparent;
+    border: 1px solid #3A444E;
+    border-radius: 10px;
+    top: 349px;
+    left: 390px;
+}
+
+.faq-four {
+    position: absolute;
+    width: 716px;
+    height: 152px;
+    background-color: #FFFFFF;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    top: 429px;
+    left: 390px;
+}
+
+.faq-five {
+    position: absolute;
+    width: 716px;
+    height: 64px;
+    background-color: transparent;
+    border: 1px solid #3A444E;
+    border-radius: 10px;
+    top: 597px;
+    left: 390px;
+}
+
+.faq-six {
+    position: absolute;
+    width: 716px;
+    height: 64px;
+    background-color: transparent;
+    border: 1px solid #3A444E;
+    border-radius: 10px;
+    top: 677px;
+    left: 390px;
+}
+
+.question {
+    position: absolute;
+    width: 390px;
+    height: 553px;
+    background-color: #363A4D;
+    border-radius: 20px;
+    top: 189px;
+    left: 1140px;
+}
+
+.faq-content p {
+    position: absolute;
+    font-family: 'Proxima Nova', sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+    top: 5px;
+    left: 34px;
+    color: white;
+}
+
+.faq-four p {
+    color: #282B38;
+    font-weight: 600;
+    font-size: 19px;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 5px;
+    left: 34px;
+}
+
+.faq-four .ans {
+    color: #282B38;
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Proxima Nova', sans-serif;
+    top: 40px;
+    left: 34px;
+}
+
+.faq-content .str {
+    position: absolute;
+    top: 20px;
+    width: 30.17px;
+    height: 27.17px;
+    right: 20.42px;
+}
+
+.faq-four .str1 {
+    position: absolute;
+    top: 20px;
+    width: 27.17px;
+    height: 26.16px;
+    right: 20.42px;
+}
+
+.question .ost {
+    position: absolute;
+    top: 38px;
+    left: 40px;
+    font-weight: 600;
+    font-size: 24px;
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.question .ost-bio {
+    position: absolute;
+    top: 82px;
+    left: 40px;
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.question .n {
+    position: absolute;
+    width: 310px;
+    height: 56px;
+    top: 170px;
+    left: 40px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.question .tel {
+    position: absolute;
+    width: 310px;
+    height: 56px;
+    top: 240px;
+    left: 40px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.question .em {
+    position: absolute;
+    width: 310px;
+    height: 56px;
+    top: 310px;
+    left: 40px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.question .q {
+    position: absolute;
+    width: 310px;
+    height: 70px;
+    top: 380px;
+    left: 40px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.question .submit {
+    position: absolute;
+    background-color: #E58D35;
+    color: #FFFFFF;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    width: 310px;
+    height: 68px;
+    border: none;
+    border-radius: 90px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    left: 40px;
+    top: 470px;
+    padding-right: 121px;
+}
+
+.btn:hover {
+    background-color: #e56a00;
+}
+
+.question .str2 {
+    position: absolute;
+    top: 490px;
+    width: 30.17px;
+    height: 27.17px;
+    right: 60px;
+}
+
+.tm-main {
+    position: relative;
+    top: 100px;
+    width: 1820px;
+    height: 1265px;
+    margin: 0 auto;
+    border-radius: 20px;
+    background-color: #363A4D;
+}
+
+.tm-content h1 {
+    position: absolute;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 660px;
+    margin-top: 70px;
+}
+
+.tm-content p {
+    position: absolute;
+    font-size: 24px;
+    font-weight: 200;
+    margin-bottom: 20px;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    margin-left: 810px;
+    margin-top: 120px;
+}
+
+.line6 {
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: #89C249;
+    margin-left: 880px;
+    margin-top: 180px;
+}
+
+.tm-content img {
+    position: absolute;
+    left: 925px;
+    top: 283px;
+}
+
+.tm-content .on {
+    position: absolute;
+    left: -444px;
+    top: 200px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.tm-content .tw {
+    position: absolute;
+    left: -444px;
+    top: 300px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.tm-content .th {
+    position: absolute;
+    left: -444px;
+    top: 430px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.tm-content .fr {
+    position: absolute;
+    left: 164px;
+    top: 700px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.tm-content .fv {
+    position: absolute;
+    left: 164px;
+    top: 860px;
+    font-family: 'Proxima Nova', sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.ppt {
+    position: absolute;
+    width: 243px;
+    height: 68px;
+    border-radius: 90px;
+    background-color: #E58D35;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Proxima Nova', sans-serif;
+    color: white;
+    bottom: 120px;
+    right: 610px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.foot-content {
+    position: relative;
+    height: 500px;
+}
+
+.logo2 img {
+    position: absolute;
+    height: 60px;
+    left: 390px;
+    top: 154px;
+}
+
+.foot-content .tex {
+    position: absolute;
+    font-size: 14px;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    left: 405px;
+    top: 220px;
+}
+
+.foot-content .first {
+    position: absolute;
+    left: 743px;
+    top: 160px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: #FFFFFF;
+}
+
+.foot-content .second {
+    position: absolute;
+    left: 995px;
+    top: 160px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: #FFFFFF;
+}
+
+.foot-content .third {
+    position: absolute;
+    left: 1275px;
+    top: 160px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Proxima Nova', sans-serif;
+    color: #FFFFFF;
+}
+
+.foot-content .link {
+    display: grid;
+    gap: 10px;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    left: 743px;
+    top: 220px;
+}
+
+.foot-content .link2 {
+    display: grid;
+    gap: 10px;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    left: 995px;
+    top: 220px;
+}
+
+.foot-content .link3 {
+    display: grid;
+    gap: 10px;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Proxima Nova', sans-serif;
+    left: 1275px;
+    top: 220px;
+}
+
+button {
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
